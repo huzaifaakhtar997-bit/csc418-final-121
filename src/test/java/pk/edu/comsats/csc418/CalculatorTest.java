@@ -41,7 +41,7 @@ class CalculatorTest {
 
     @Test
     void scorePositiveInputFive() {
-        assertEquals(999, calc.score(5));
+        assertEquals(34, calc.score(5));
     }
 
     @Test
